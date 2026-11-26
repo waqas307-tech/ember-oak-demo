@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ember &amp; Oak — Austin, TX | Wood-Fired Food, Family Tables</title>
+  <meta name="description" content="Ember & Oak — a family restaurant on East 6th, Austin. Wood-fired dishes, honest prices, table booking and takeaway. Open 7 days.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top strip: today's hours are filled in by script.js -->
+  <div class="topbar">
+    <p><span class="dot"></span> Open today: <strong id="today-hours">11:00 AM – 10:00 PM</strong> &nbsp;·&nbsp; 1208 East 6th Street, Austin, TX &nbsp;·&nbsp; (512) 555-0173</p>
+  </div>
+
+  <!-- Header: logo left, links right, sticks to the top while scrolling -->
+  <header class="site-header" id="site-header">
+    <a class="logo" href="#top" aria-label="Ember and Oak home">
+      <svg class="logo-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3c1 3-2 4.5-2 7.5A4.5 4.5 0 0 0 12 15a4.5 4.5 0 0 0 2-4.5C14 8 11 6 12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M5 19h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>Ember <em>&amp;</em> Oak</span>
+    </a>
+    <button class="menu-button" id="menu-button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav">
+      <a href="#menu">Menu</a>
+      <a href="#story">Our Story</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit Us</a>
+      <a class="call-button" href="tel:+15125550173">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        Book a table
+      </a>
+    </nav>
+  </header>
+
+  <!-- HERO: the first impression — big photo, big promise, two clear buttons -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <p class="hero-badge">★ 4.8 — loved by our East 6th neighbours</p>
+      <h1>Wood-fired food,<br><em>family tables.</em></h1>
+      <p class="hero-sub">Everything cooked over Texas oak, served the way a family dinner should be — generous portions, honest prices, and nobody in a hurry to leave.</p>
+      <div class="hero-buttons">
+        <a class="button" href="#menu">See the menu</a>
+        <a class="button button-ghost" href="https://maps.google.com/?q=1208+East+6th+Street+Austin+TX" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div class="hero-chips">
+        <span>Wood-fired grill</span>
+        <span>Family friendly</span>
+        <span>Takeaway</span>
+        <span>Vegetarian options</span>
+      </div>
+    </div>
+    <a class="hero-scroll" href="#menu" aria-label="Scroll to menu">↓</a>
+  </section>
+
+  <!-- Moving strip: the restaurant's promises, scrolling slowly -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Wood-fired every day</span><i>✦</i><span>Family recipes since 2016</span><i>✦</i><span>Local Texas produce</span><i>✦</i><span>Book online in one minute</span><i>✦</i><span>Takeaway in 20 minutes</span><i>✦</i>
+      <span>Wood-fired every day</span><i>✦</i><span>Family recipes since 2016</span><i>✦</i><span>Local Texas produce</span><i>✦</i><span>Book online in one minute</span><i>✦</i><span>Takeaway in 20 minutes</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- SIGNATURE MENU: photo cards for the four favourites -->
+  <section class="section" id="menu">
+    <p class="eyebrow">The menu</p>
+    <h2>Cooked over oak, <em>served with care</em></h2>
+    <p class="section-intro">Our four most-loved dishes — the ones our regulars drive across town for.</p>
+
+    <div class="menu-grid">
+      <article class="menu-card reveal">
+        <div class="menu-photo"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=900&auto=format&fit=crop" alt="Wood-fired ribeye steak, sliced and served"><span class="tag">Bestseller</span></div>
+        <div class="menu-body">
+          <div class="menu-line"><h3>Oak-Grilled Ribeye</h3><p class="price">$28.00</p></div>
+          <p>12 oz ribeye over Texas oak, garlic butter, roasted potatoes and grilled spring onions.</p>
+        </div>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-photo"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=900&auto=format&fit=crop" alt="Wood-fired pizza with fresh toppings"><span class="tag">From the oven</span></div>
+        <div class="menu-body">
+          <div class="menu-line"><h3>Wood-Fired Margherita</h3><p class="price">$16.00</p></div>
+          <p>Thin crust, San Marzano tomatoes, fresh mozzarella and basil — 90 seconds in the wood oven.</p>
+        </div>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-photo"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=900&auto=format&fit=crop" alt="Fresh garden salad bowl"><span class="tag">Light &amp; fresh</span></div>
+        <div class="menu-body">
+          <div class="menu-line"><h3>Harvest Garden Bowl</h3><p class="price">$14.50</p></div>
+          <p>Roasted vegetables, grains, avocado and lemon dressing. Add grilled chicken for $5.</p>
+        </div>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-photo"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=900&auto=format&fit=crop" alt="Chocolate dessert with cream"><span class="tag">Weekend favourite</span></div>
+        <div class="menu-body">
+          <div class="menu-line"><h3>Chocolate Ember Cake</h3><p class="price">$8.50</p></div>
+          <p>Warm dark chocolate cake, smoked salt, vanilla ice cream. Made to share — rarely shared.</p>
+        </div>
+      </article>
+    </div>
+
+    <!-- Full price list: two calm columns, like a real restaurant menu board -->
+    <div class="price-list reveal">
+      <div>
+        <h3>From the grill</h3>
+        <ul>
+          <li><span>Oak-Grilled Chicken</span><b>$19.00</b></li>
+          <li><span>Smoked Brisket Plate</span><b>$22.00</b></li>
+          <li><span>Grilled Salmon</span><b>$24.00</b></li>
+          <li><span>House Burger</span><b>$15.50</b></li>
+          <li><span>Veggie Skewers</span><b>$14.00</b></li>
+          <li><span>Kids Chicken &amp; Chips</span><b>$9.00</b></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Sides &amp; drinks</h3>
+        <ul>
+          <li><span>Roasted Potatoes</span><b>$5.50</b></li>
+          <li><span>Garlic Bread</span><b>$4.50</b></li>
+          <li><span>House Salad</span><b>$6.00</b></li>
+          <li><span>Fresh Lemonade</span><b>$4.00</b></li>
+          <li><span>Iced Tea</span><b>$3.50</b></li>
+          <li><span>Local Craft Beer</span><b>$6.50</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special offer: the kind of banner a real client updates for promotions -->
+  <section class="offer reveal">
+    <div class="offer-inner">
+      <p class="offer-tag">Weeknight treat</p>
+      <h2>Family Night, every Tuesday — kids eat free</h2>
+      <p>One free kids meal with every adult main, 5–8 PM. Book ahead — Tuesdays fill up fast.</p>
+      <a class="button button-light" href="tel:+15125550173">Book a table</a>
+    </div>
+  </section>
+
+  <!-- STORY: photo on one side, honest story and proof numbers on the other -->
+  <section class="section story" id="story">
+    <div class="story-photo reveal"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1400&auto=format&fit=crop" alt="Inside Ember and Oak — warm wood tables and soft light"></div>
+    <div class="story-text reveal">
+      <p class="eyebrow">Our story</p>
+      <h2>A restaurant that feels like <em>Sunday dinner</em></h2>
+      <p>Ember &amp; Oak started in 2016 with one wood oven, a family recipe book and a simple idea: good food should bring people to the same table, not rush them away from it.</p>
+      <p>Nine years on, we still cook everything over Texas oak, still buy from the same local farms, and still know most of our regulars by name — and by their usual order.</p>
+      <div class="stats">
+        <div><b>2016</b><span>Est. on East 6th</span></div>
+        <div><b>120k+</b><span>Meals served a year</span></div>
+        <div><b>4.8★</b><span>From 1,200+ reviews</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery strip: three photos that sell the feeling of the place -->
+  <section class="gallery" aria-label="Photos of the restaurant">
+    <img class="reveal" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1400&auto=format&fit=crop" alt="A set table at Ember and Oak in the evening">
+    <img class="reveal" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=900&auto=format&fit=crop" alt="Dishes fresh from the kitchen">
+    <img class="reveal" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1920&auto=format&fit=crop" alt="A finished plate at Ember and Oak">
+  </section>
+
+  <!-- REVIEWS: trust builders, shown as cards with stars -->
+  <section class="section" id="reviews">
+    <p class="eyebrow">Reviews</p>
+    <h2>What our neighbours <em>actually say</em></h2>
+    <div class="review-grid">
+      <article class="review-card reveal">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <p>“The ribeye alone is worth the trip — and the staff remembered our anniversary from last year.”</p>
+        <cite>— Sarah M., regular since 2018</cite>
+      </article>
+      <article class="review-card reveal">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <p>“Our kids ask for Family Night every single week. Easy booking, quick food, nobody leaves hungry.”</p>
+        <cite>— James R., Austin</cite>
+      </article>
+      <article class="review-card reveal">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <p>“We booked a table for twenty for my dad's birthday. On time, warm, and everyone asked where it was.”</p>
+        <cite>— Priya K., Austin</cite>
+      </article>
+    </div>
+  </section>
+
+  <!-- VISIT: hours (today is highlighted by script.js), address, directions -->
+  <section class="section visit" id="visit">
+    <div class="visit-card reveal">
+      <p class="eyebrow">Visit us</p>
+      <h2>Come say hello</h2>
+      <table class="hours-table" id="hours-table">
+        <tr data-days="1,2,3,4"><td>Monday – Thursday</td><td>11:00 AM – 10:00 PM</td></tr>
+        <tr data-days="5,6"><td>Friday – Saturday</td><td>11:00 AM – 11:00 PM</td></tr>
+        <tr data-days="0"><td>Sunday</td><td>10:00 AM – 9:00 PM</td></tr>
+      </table>
+      <p class="today-note" id="today-note"></p>
+    </div>
+    <div class="visit-card reveal">
+      <p class="eyebrow">Find us</p>
+      <h2>1208 East 6th Street</h2>
+      <p class="address">Austin, TX 78702<br>Free parking behind the restaurant · Bus 20 stops 2 minutes away</p>
+      <ul class="features">
+        <li>Book a table online in one minute</li>
+        <li>Outdoor patio — kids welcome</li>
+        <li>Takeaway ready in 20 minutes</li>
+        <li>Private room for birthdays &amp; events</li>
+      </ul>
+      <a class="button" href="https://maps.google.com/?q=1208+East+6th+Street+Austin+TX" target="_blank" rel="noopener">Get directions on Google Maps</a>
+    </div>
+  </section>
+
+  <!-- CONTACT: simple form, script.js shows the thank-you note -->
+  <section class="section contact" id="contact">
+    <p class="eyebrow">Contact</p>
+    <h2>Book a table, or ask us anything</h2>
+    <p class="section-intro">Birthdays, big groups, or just saying hello — we reply within one working day.</p>
+    <form id="contact-form" class="reveal">
+      <div class="form-row">
+        <div>
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div>
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+      </div>
+      <label for="message">Your message</label>
+      <textarea id="message" name="message" rows="4" placeholder="Hi! I would like to book a table for 4 on Friday..." required></textarea>
+      <button class="button" type="submit">Send message</button>
+      <p class="form-note" id="form-note" role="status"></p>
+    </form>
+  </section>
+
+  <footer class="site-footer">
+    <p class="footer-logo">Ember <em>&amp;</em> Oak</p>
+    <p>1208 East 6th Street, Austin, TX 78702 · (512) 555-0173 · Open 7 days a week</p>
+    <p>Follow along on Instagram <b>@emberandoakaustin</b></p>
+    <p class="footer-small">Demo website — a fictional restaurant, made as a design sample.</p>
+  </footer>
+
+  <!-- Sticky call button on phones: one tap and the customer is calling -->
+  <a class="sticky-call" href="tel:+15125550173">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    Book a table
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
